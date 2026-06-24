@@ -1,0 +1,10 @@
+width 
+height
+backgroud color
+bordor radius
+padding
+margin
+text align
+box shadow
+hover
+transition
